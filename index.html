@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head>
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yabu Pushelberg · Project archive</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#25261f;--muted:#706f65;--line:#d4d2c9;--paper:#f8f7f2;--pad:clamp(20px,4.3vw,96px);--gap:clamp(15px,1.75vw,38px);--serif:'Times New Roman',Times,serif}
+body{background:var(--paper);color:var(--ink);font:14px/1.4 Arial,sans-serif;margin:0;padding:0 var(--pad);-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}a,button,select{color:inherit;cursor:pointer;text-decoration:none}button,select,input{border:0;background:none;padding:0;font:inherit;color:inherit}button,a{touch-action:manipulation}button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+a:hover,button:hover{color:#926143}svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.55;vertical-align:middle;flex-shrink:0}
+header,footer,.row,.bar,.controls,.caption,.tools,nav,.end{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header,footer{height:72px;border-bottom:1px solid var(--line)}
+.micro,footer,.tag{font:11px/1.45 Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em}
+.brand{display:flex;align-items:center;gap:18px}.monogram{font:32px var(--serif);letter-spacing:-.12em;border-right:1px solid var(--line);padding-right:20px;line-height:.9}
+.search{display:flex;align-items:center;gap:11px;width:clamp(230px,24vw,390px);border-bottom:1px solid #a8a69b;padding:8px 0}.search input{width:100%;outline:none}.search:focus-within{border-color:var(--ink)}
+h1,h2,p{margin:0;font-weight:400}h1{font:normal clamp(48px,6.9vw,155px)/1 var(--serif);letter-spacing:-.057em}
+.intro{display:flex;justify-content:space-between;align-items:flex-end;margin:3.3vw 0 3.7vw;gap:20px}
+.stats{color:var(--muted);padding-bottom:.45vw;text-align:right;white-space:nowrap;line-height:1.9}
+.stats b{font-weight:normal;color:var(--ink)}
+.bar{border-block:1px solid var(--line);margin-bottom:var(--gap);min-height:60px}
+nav{gap:30px}nav button{height:59px;position:relative;color:var(--muted);font-size:15px;gap:6px}nav small{font-size:11px;align-self:center;transform:translateY(-4px)}
+nav button.active{color:var(--ink)}nav button.active:after{content:'';position:absolute;bottom:-1px;height:2px;width:100%;background:currentColor}
+.controls{gap:26px;font-size:13px}.select{position:relative;display:flex;align-items:center;gap:7px}.select svg{width:14px}.select select{position:absolute;inset:0;width:100%;height:100%;opacity:0}.select:focus-within{outline:1px solid}
+.tools{gap:14px;border-left:1px solid var(--line);padding-left:22px}.tools button{color:#9d9a91}.tools button.active{color:var(--ink)}
+#grid,.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px var(--gap)}
+.frame{display:block;background:#e7e5de;overflow:hidden;aspect-ratio:1.48}
+.frame img,.photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.035)}
+.caption{align-items:baseline;margin:13px 0 5px;gap:10px}
+h2{font:clamp(22px,1.72vw,42px)/1.08 var(--serif);letter-spacing:-.028em}
+.count{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}.count svg{width:15px}
+.tag{letter-spacing:.085em;color:var(--muted);font-size:10.5px}.tag span+span:before{content:" / ";white-space:pre;color:#a6a295;margin:0 4px}
+#grid.list{display:block}.list .card{display:grid;grid-template-columns:110px 1fr 35%;align-items:center;gap:25px;padding:12px 0;border-bottom:1px solid var(--line)}
+.list .caption{margin:0;align-items:center}.list .tag{text-align:right}
+footer{margin:70px 0 12px;border-top:1px solid var(--line);border-bottom:0;color:var(--muted);font-size:10px}
+#empty{text-align:center;padding:70px 0;font:28px var(--serif)}#reset{display:block;margin:18px auto;font:14px Arial;text-decoration:underline}
+#project{padding-top:24px}.back{font-size:13px}.project-title{margin:42px 0 20px;font-size:clamp(46px,5vw,106px)}.sub{padding-bottom:23px;border-bottom:1px solid var(--line);margin-bottom:20px;flex-wrap:wrap}
+.photos{align-items:start;gap:var(--gap)}.column{display:grid;gap:var(--gap)}
+.photo{display:block;position:relative;width:100%;background:#e7e5de;cursor:zoom-in;overflow:hidden}
+.photo span{position:absolute;bottom:10px;left:10px;padding:5px 9px;color:white;background:#161611bf;font-size:11px;opacity:0;transition:opacity .2s}.photo:hover span,.photo:focus span{opacity:1}
+.end{margin-top:45px;border-top:1px solid var(--line);padding-top:25px}.end button{max-width:47%;text-align:left}.end button:last-child{text-align:right;margin-left:auto}
+dialog{background:#181916;color:#f8f7f2;border:0;margin:0;padding:0;width:100%;height:100dvh;max-width:none;max-height:none;overflow:hidden}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}dialog::backdrop{background:#181916}body:has(dialog[open]){overflow:hidden}
+dialog .row{padding:13px 24px;min-height:60px}dialog a:hover,dialog button:hover{color:#d5b5a1}#lightTitle{font:23px var(--serif);text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+#stage{overflow:auto;display:flex;position:relative;touch-action:pan-y pinch-zoom}#full{width:100%;height:100%;object-fit:contain;cursor:zoom-in;margin:auto;display:block}#stage.zoom{touch-action:auto}#stage.zoom img{width:auto;height:auto;max-width:none;max-height:none;cursor:zoom-out;flex-shrink:0}
+.prev,.next{position:absolute;top:48%;background:#191a17a6;border-radius:50%;width:45px;height:45px}.prev{left:1.5vw}.next{right:1.5vw}
+#dims{color:#c4c3ba;font-size:13px}#position{font-variant-numeric:tabular-nums}dialog .row a{display:inline-flex;align-items:center;gap:7px}.action{display:flex;gap:21px;align-items:center}
+@media(min-width:1750px){#grid:not(.list){grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:960px){#grid,.photos{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{gap:15px}nav{gap:20px}.tools{padding-left:13px;gap:10px}.list .card{grid-template-columns:95px 1fr 31%}.stats{font-size:12px}}
+@media(max-width:760px){.bar{flex-wrap:wrap;gap:0}.controls{width:100%;height:47px;border-top:1px solid var(--line)}nav{gap:25px}nav button{height:48px}.intro{margin:33px 0 23px;align-items:start;flex-direction:column;gap:14px}.stats br{display:none}.stats b{margin-right:14px}.stats{text-align:left}.search{width:47%}.brand{gap:10px}.monogram{font-size:25px;padding-right:12px}.micro{font-size:9px}.list .card{grid-template-columns:80px 1fr;gap:4px 12px}.list .tag{text-align:left}.list .frame{grid-row:span 2}.list h2{font-size:19px}.row{gap:8px}dialog .row{padding:12px 15px}#lightTitle{font-size:18px}.action{gap:14px}.wide{display:none}#dims{font-size:11px}footer{letter-spacing:.04em}.project-title{margin-top:27px}.sub{gap:14px}}
+@media(max-width:580px){#grid,.photos{grid-template-columns:1fr}#grid{row-gap:28px}.search input{font-size:12px}.bar{margin-bottom:20px}h1{font-size:11vw}.search{gap:5px}.prev,.next{width:36px;height:36px}.tag{font-size:10px}.sub{font-size:12px}.tools{padding-left:10px}.controls{font-size:12px;gap:8px}.select{gap:2px}.select span{max-width:37vw;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style><link rel="stylesheet" href="Previews/discover.css"></head>
+<body>
+<header><a class="brand" href="#" id="home"><span class="monogram">YP</span><span class="micro">Independent archive</span></a>
+<label class="search" id="searchBox"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="M16 16L22 22"/></svg><input id="search" type="search" placeholder="Search projects, cities, brands" aria-label="Search projects, cities, brands"></label>
+<a id="source" class="micro" target="_blank" rel="noopener" hidden>View project online ↗</a></header>
+<main id="index">
+<section class="intro"><h1>Yabu Pushelberg</h1><p class="stats" aria-live="polite" id="stats"></p></section>
+<div class="bar"><nav id="tabs" aria-label="Portfolio"></nav>
+<div class="controls">
+<div class="backups" hidden id="backups"><button id="exportFav" title="Download favourite list">Export</button><button id="importFav" title="Merge a saved list">Import</button><input type="file" accept=".json" hidden id="favFile"></div>
+<button hidden id="shuffle"><svg viewBox="0 0 24 24"><path d="M2 5h4c5 0 7 14 12 14h4m-4-4 4 4-4 4M2 19h4c2 0 3-2 4-4m4-6c1-2 2-4 4-4h4m-4-4 4 4-4 4"/></svg>Shuffle</button>
+<label class="select"><span id="catText"></span><select id="category" aria-label="Category"></select></label>
+<label class="select"><span id="sortText">Portfolio order</span><select id="sort" aria-label="Sort projects"><option>Portfolio order</option><option>Name A–Z</option><option>Newest first</option><option>Most images</option></select></label>
+<div class="tools"><button id="tiles" class="active" aria-label="Grid view"><svg viewBox="0 0 24 24" fill="currentColor" style="fill:currentColor;stroke:none"><path d="M2 2h8v8H2zM14 2h8v8h-8zM2 14h8v8H2zM14 14h8v8h-8z"/></svg></button><button id="lines" aria-label="List view"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button></div></div></div>
+<div class="row igInfo" id="igInfo" hidden><a href="https://www.instagram.com/yabupushelberg/" target="_blank" rel="noopener">@yabupushelberg ↗</a><span>06 May 2020 – 19 Dec 2026</span><a href="Instagram/Sources.csv" download>Post sources ↓</a></div>
+<div id="grid"></div><div id="feed" hidden aria-label="All images"></div>
+<button id="goTop" hidden aria-label="Back to top" onclick="scrollTo(0,0)">↑</button>
+<div id="empty" hidden><span id="emptyText">No projects found</span><button id="reset">Clear filters</button></div>
+</main>
+<main id="project" hidden><div class="row"><button id="back" class="back">← &nbsp; Back to projects</button><span class="micro" id="section"></span></div>
+<h1 class="project-title" id="name"></h1><div class="row sub"><div class="tag" id="meta"></div><div class="row"><span id="total"></span><a id="folder" target="_blank">Project files ↗</a></div></div>
+<div class="photos" id="photos"></div><div class="end" id="neighbors"></div></main>
+<footer><a id="sources" href="Sources.csv" download>Image sources ↓</a><a href="https://www.yabupushelberg.com/" target="_blank" rel="noopener">Yabu Pushelberg ↗</a><button onclick="scrollTo(0,0)">Top ↑</button></footer>
+<dialog id="viewer" aria-label="Full resolution image">
+<div class="focus">
+<div class="row"><button id="undo" hidden aria-label="Previous selection">←</button><a id="lightTitle" title="View project"></a><div class="action">
+<button id="savePhoto" class="heart"></button>
+<button id="toggleSimilar" title="Toggle similar images" aria-label="Toggle similar images" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M15 3v18M15 10h7m-7 5h7"/></svg></button>
+<button id="zoom" title="Actual size (Z)" aria-label="Toggle actual size"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="M16 16L22 22M6 10h8M10 6v8"/></svg></button>
+<a id="download" download title="Save original image" aria-label="Save original image"><svg viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></svg></a>
+<button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m3 3 18 18M3 21 21 3"/></svg></button></div></div>
+<div id="stage" aria-label="Scroll to zoom, drag with the middle mouse button to pan"><img id="full" draggable="false" alt=""></div>
+<button id="magnification" hidden title="Fit image (Z)"></button>
+<button class="prev" id="prev" aria-label="Previous image">←</button><button id="next" class="next" aria-label="Next image">→</button>
+<div class="row"><span id="position"></span><span id="dims"></span><a id="original" target="_blank" rel="noopener">Open original ↗</a></div></div>
+<aside id="related"><div class="row"><h2>More like this</h2></div><div id="matches"></div></aside>
+</dialog>
+<script src="Previews/library.js"></script>
+<script src="Previews/similar.js"></script>
+<script src="Previews/instagram.js"></script>
+<script src="Previews/discover.js"></script>
+<script src="Previews/controls.js"></script>
+<script src="Previews/gallery.js"></script>
+</body></html>
